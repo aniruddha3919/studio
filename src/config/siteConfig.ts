@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Suravi Caterer",
-  tagline: "From Weddings to Private Gatherings, We Offer Top-Notch Catering Tailored to Your Needs.",
+  tagline: "Where Every Bite Tells a Story. Premium Catering for Your Most Special Days.",
   description: "Be it a corporate event, birthday, BBQ, or themed party, we serve mouthwatering food with impeccable presentation and service.",
   contact: {
     phone: "+91 62892 40250",
