@@ -28,8 +28,7 @@ export default function Navbar() {
 
   return (
     <nav className={cn(
-      "fixed top-0 w-full z-50 transition-all duration-300 px-6 py-4",
-      scrolled ? "bg-white/90 backdrop-blur-md shadow-md" : "bg-transparent"
+      "fixed top-0 w-full z-50 transition-all duration-300 px-6 py-4 bg-white shadow-md"
     )}>
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center space-x-2">

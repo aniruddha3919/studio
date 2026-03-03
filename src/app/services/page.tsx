@@ -30,7 +30,7 @@ export default function ServicesPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="rounded-3xl overflow-hidden shadow-2xl h-[500px]">
               <img 
-                src="https://picsum.photos/seed/featured/800/1000" 
+                src="../images/download.png" 
                 alt="Featured Event Catering" 
                 className="w-full h-full object-cover"
                 data-ai-hint="wedding reception"

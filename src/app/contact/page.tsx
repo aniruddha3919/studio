@@ -100,41 +100,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Contact Form */}
-          <div className="bg-primary/5 p-10 md:p-16 rounded-3xl">
-            <h2 className="text-3xl font-headline font-bold text-primary mb-2">Book a Consultation</h2>
-            <p className="text-muted-foreground mb-10">Tell us about your event and we&apos;ll create the perfect menu.</p>
-            
-            <form onSubmit={handleSubmit} className="space-y-6">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <div className="space-y-2">
-                  <Label htmlFor="name" className="text-primary font-bold">Full Name</Label>
-                  <Input id="name" placeholder="John Doe" required className="rounded-xl border-slate-200 focus:ring-primary h-12" />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="phone" className="text-primary font-bold">Phone Number</Label>
-                  <Input id="phone" placeholder="+91 XXXX XXXX XX" required className="rounded-xl border-slate-200 focus:ring-primary h-12" />
-                </div>
-              </div>
-
-              <div className="space-y-2">
-                <Label htmlFor="event" className="text-primary font-bold">Event Type</Label>
-                <Input id="event" placeholder="Wedding, Birthday, Corporate..." required className="rounded-xl border-slate-200 focus:ring-primary h-12" />
-              </div>
-
-              <div className="space-y-2">
-                <Label htmlFor="message" className="text-primary font-bold">Your Message</Label>
-                <Textarea id="message" placeholder="Tell us about guest count, date, and food preferences..." className="min-h-[150px] rounded-xl border-slate-200 focus:ring-primary p-4" required />
-              </div>
-
-              <Button type="submit" className="w-full gradient-blue text-white rounded-2xl py-8 text-lg font-bold group">
-                <span className="flex items-center gap-3">
-                  Send Inquiry
-                  <Send size={20} className="group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                </span>
-              </Button>
-            </form>
-          </div>
+          
         </div>
       </section>
     </div>
