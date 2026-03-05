@@ -34,7 +34,7 @@ export default function Home() {
       {/* Transition Banner Image */}
       <div className="relative w-full overflow-hidden" style={{ height: '260px' }}>
         <img
-          src="/images/our-service.png"
+          src="/images/our-service2.png"
           alt="Our Services"
           className="w-full h-full object-cover object-top"
         />
@@ -44,7 +44,7 @@ export default function Home() {
 
         {/* Services Overview — overlaps the banner image above */}
         <AnimatedSection direction="up">
-          <section className="w-full py-20 px-6 bg-white rounded-t-3xl shadow-lg relative z-10 -mt-16">
+          <section className="w-full pt-12 pb-20 px-6 bg-white rounded-t-3xl shadow-lg relative z-10 -mt-24">
             {/* Section Header */}
             <div className="text-center mb-14">
               <div className="flex items-center justify-center gap-3 mb-3">
