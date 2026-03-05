@@ -12,34 +12,28 @@ export const siteConfig = {
   },
   services: [
     {
-      title: "Wedding Catering",
-      description: "Elegant multi-course meals and stunning presentations for your special day.",
+      title: "Wedding Services",
+      description: "Suravi Caterer specializes in creating unforgettable wedding experiences with exquisite Bengali cuisine.",
       icon: "Heart",
+      image: "https://i.pinimg.com/736x/ba/6e/fc/ba6efc320ec193b6634e5cd2b3799768.jpg",
     },
     {
-      title: "Corporate Events",
-      description: "Professional catering solutions for meetings, conferences, and office parties.",
+      title: "Corporate Catering",
+      description: "Suravi Caterer provides top-notch corporate catering services, offering a diverse menu tailored to your event's needs.",
       icon: "Briefcase",
+      image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=300&h=300&fit=crop&auto=format",
     },
     {
-      title: "Birthday Parties",
-      description: "Fun and delicious menus tailored to all ages, from kids to adults.",
-      icon: "Cake",
+      title: "Small Party Reception",
+      description: "Suravi Caterer makes your small gatherings special with our delightful foods.",
+      icon: "PartyPopper",
+      image: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=300&h=300&fit=crop&auto=format",
     },
     {
-      title: "BBQ Parties",
-      description: "Authentic grilled flavors and casual outdoor dining experiences.",
-      icon: "Flame",
-    },
-    {
-      title: "Themed Events",
-      description: "Creative food menus that perfectly match your event's unique theme.",
-      icon: "Music",
-    },
-    {
-      title: "Private Gatherings",
-      description: "Intimate dining experiences for family reunions and small get-togethers.",
-      icon: "Users",
+      title: "Pooja Catering",
+      description: "Suravi Caterer enhances your pooja ceremonies with our sacred and authentic Bengali offerings.",
+      icon: "Sparkles",
+      image: "https://i.pinimg.com/736x/c4/bb/82/c4bb82d65d533e9421f8345cfde4aa61.jpg",
     },
   ],
   theme: {

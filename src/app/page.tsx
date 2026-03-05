@@ -2,9 +2,11 @@ import Hero from '@/components/Hero';
 import AnimatedSection from '@/components/AnimatedSection';
 import { siteConfig } from '@/config/siteConfig';
 import ServiceCard from '@/components/ServiceCard';
+import Testimonials from '@/components/Testimonials';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { CheckCircle2 } from 'lucide-react';
+
 
 const GALLERY_IMAGES = [
   {
@@ -29,34 +31,48 @@ export default function Home() {
   return (
     <div className="pb-20">
       <Hero />
+      {/* Transition Banner Image */}
+      <div className="relative w-full overflow-hidden" style={{ height: '260px' }}>
+        <img
+          src="/images/our-service.png"
+          alt="Our Services"
+          className="w-full h-full object-cover object-top"
+        />
+      </div>
 
-      <div className="space-y-32 pt-20">
+      <div className="space-y-32">
 
-        {/* Services Overview */}
+        {/* Services Overview — overlaps the banner image above */}
         <AnimatedSection direction="up">
-          <section className="max-w-7xl mx-auto px-6">
-            <div className="text-center mb-16">
-              <h2 className="text-blue-600 font-medium tracking-widest uppercase text-sm mb-4">What We Do</h2>
-              <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary">Exceptional Catering Services</h3>
+          <section className="w-full py-20 px-6 bg-white rounded-t-3xl shadow-lg relative z-10 -mt-16">
+            {/* Section Header */}
+            <div className="text-center mb-14">
+              <div className="flex items-center justify-center gap-3 mb-3">
+                <div className="w-8 h-px bg-primary" />
+                <span className="text-secondary font-semibold text-sm tracking-widest uppercase" style={{ fontFamily: "'Poppins', sans-serif" }}>
+                  Our Services
+                </span>
+                <div className="w-8 h-px bg-primary" />
+              </div>
+              <h2
+                className="text-4xl md:text-5xl font-bold text-primary"
+                style={{ fontFamily: "'Poppins', sans-serif" }}
+              >
+                <span className="border-b-4 border-secondary">W</span>hat We Offer
+              </h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {siteConfig.services.slice(0, 3).map((service, i) => (
+
+            {/* Cards Grid */}
+            <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {siteConfig.services.map((service, i) => (
                 <AnimatedSection key={service.title} direction="up" delay={i * 120}>
                   <ServiceCard
                     title={service.title}
                     description={service.description}
-                    iconName={service.icon}
+                    image={service.image}
                   />
                 </AnimatedSection>
               ))}
-            </div>
-            <div className="mt-12 text-center">
-              <Button asChild variant="link" className="text-primary font-bold text-lg group">
-                <Link href="/services" className="flex items-center gap-2">
-                  Explore All Services
-                  <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </Button>
             </div>
           </section>
         </AnimatedSection>
@@ -83,7 +99,7 @@ export default function Home() {
         </AnimatedSection>
 
         {/* About Preview */}
-        <section className="bg-white py-24">
+        <section className="bg-white py-16">
           <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <AnimatedSection direction="left">
               <div className="relative">
@@ -104,7 +120,7 @@ export default function Home() {
             <AnimatedSection direction="right" delay={150}>
               <div>
                 <h2 className="text-blue-600 font-medium tracking-widest uppercase text-sm mb-4">About Us</h2>
-                <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">Crafting Memorable Culinary Moments</h3>
+                <h3 className="text-4xl md:text-5xl font-headline font-bold text-primary mb-6">Trusted By Numerous satisfied clients</h3>
                 <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                   {siteConfig.description}
                 </p>
@@ -128,6 +144,11 @@ export default function Home() {
             </AnimatedSection>
           </div>
         </section>
+
+        {/* Testimonials — auto horizontal scroll */}
+        <div className="!mt-0">
+          <Testimonials />
+        </div>
 
         {/* CTA Section */}
         <AnimatedSection direction="up">

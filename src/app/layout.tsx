@@ -4,6 +4,7 @@ import { siteConfig } from '@/config/siteConfig';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import FloatingPhoneBanner from '@/components/FloatingPhoneBanner';
 import LoadingScreen from '@/components/LoadingScreen';
 import { Toaster } from '@/components/ui/toaster';
 
@@ -35,6 +36,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <WhatsAppButton />
+        <FloatingPhoneBanner />
         <Toaster />
       </body>
     </html>

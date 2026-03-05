@@ -13,25 +13,28 @@ export default function ServicesPage() {
         </p>
       </section>
 
-      <section className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {siteConfig.services.map((service) => (
-          <ServiceCard 
-            key={service.title}
-            title={service.title}
-            description={service.description}
-            iconName={service.icon}
-          />
-        ))}
+      <section className="w-full py-16 px-6 bg-slate-50">
+        <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {siteConfig.services.map((service) => (
+            <ServiceCard
+              key={service.title}
+              title={service.title}
+              description={service.description}
+              image={service.image}
+            />
+          ))}
+        </div>
       </section>
+
 
       {/* Featured Service Showcase */}
       <section className="bg-slate-50 py-24">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div className="rounded-3xl overflow-hidden shadow-2xl h-[500px]">
-              <img 
-                src="../images/download.png" 
-                alt="Featured Event Catering" 
+              <img
+                src="../images/download.png"
+                alt="Featured Event Catering"
                 className="w-full h-full object-cover"
                 data-ai-hint="wedding reception"
               />
